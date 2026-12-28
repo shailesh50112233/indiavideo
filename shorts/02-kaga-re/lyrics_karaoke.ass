@@ -1,0 +1,43 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Baloo 2 ExtraBold,133,&H005CE4FF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,33.3,13.3,5,54,54,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:01.12,Default,,0,0,0,,{\fade(255,0,255,0,80,2380,2500)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}कागा{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}रे,\N{\c&H00FFFFFF}कागा {\c&H00FFFFFF}रे
+Dialogue: 0,0:00:01.12,0:00:01.74,Default,,0,0,0,,{\c&H00FFFFFF}कागा {\c&H005CE4FF\fscx112\fscy112\bord37.33}रे,{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}कागा {\c&H00FFFFFF}रे
+Dialogue: 0,0:00:01.74,0:00:02.36,Default,,0,0,0,,{\c&H00FFFFFF}कागा {\c&H00FFFFFF}रे,\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}कागा{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}रे
+Dialogue: 0,0:00:02.36,0:00:03.00,Default,,0,0,0,,{\fade(0,0,255,0,0,520,640)}{\c&H00FFFFFF}कागा {\c&H00FFFFFF}रे,\N{\c&H00FFFFFF}कागा {\c&H005CE4FF\fscx112\fscy112\bord37.33}रे{\fscx100\fscy100\bord33.33}
+Dialogue: 0,0:00:03.00,0:00:03.62,Default,,0,0,0,,{\fade(255,0,255,0,80,2380,2500)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}मोरी{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}इतनी\N{\c&H00FFFFFF}अरज {\c&H00FFFFFF}तोसे
+Dialogue: 0,0:00:03.62,0:00:04.24,Default,,0,0,0,,{\c&H00FFFFFF}मोरी {\c&H005CE4FF\fscx112\fscy112\bord37.33}इतनी{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}अरज {\c&H00FFFFFF}तोसे
+Dialogue: 0,0:00:04.24,0:00:04.86,Default,,0,0,0,,{\c&H00FFFFFF}मोरी {\c&H00FFFFFF}इतनी\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}अरज{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}तोसे
+Dialogue: 0,0:00:04.86,0:00:05.50,Default,,0,0,0,,{\fade(0,0,255,0,0,520,640)}{\c&H00FFFFFF}मोरी {\c&H00FFFFFF}इतनी\N{\c&H00FFFFFF}अरज {\c&H005CE4FF\fscx112\fscy112\bord37.33}तोसे{\fscx100\fscy100\bord33.33}
+Dialogue: 0,0:00:05.50,0:00:06.12,Default,,0,0,0,,{\fade(255,0,255,0,80,2380,2500)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}चुन{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}चुन\N{\c&H00FFFFFF}खइयो {\c&H00FFFFFF}मांस
+Dialogue: 0,0:00:06.12,0:00:06.74,Default,,0,0,0,,{\c&H00FFFFFF}चुन {\c&H005CE4FF\fscx112\fscy112\bord37.33}चुन{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}खइयो {\c&H00FFFFFF}मांस
+Dialogue: 0,0:00:06.74,0:00:07.36,Default,,0,0,0,,{\c&H00FFFFFF}चुन {\c&H00FFFFFF}चुन\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}खइयो{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}मांस
+Dialogue: 0,0:00:07.36,0:00:08.00,Default,,0,0,0,,{\fade(0,0,255,0,0,520,640)}{\c&H00FFFFFF}चुन {\c&H00FFFFFF}चुन\N{\c&H00FFFFFF}खइयो {\c&H005CE4FF\fscx112\fscy112\bord37.33}मांस{\fscx100\fscy100\bord33.33}
+Dialogue: 0,0:00:08.50,0:00:09.20,Default,,0,0,0,,{\fade(255,0,255,0,80,3380,3500)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}खइयो{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}ना {\c&H00FFFFFF}दो\N{\c&H00FFFFFF}नैना {\c&H00FFFFFF}मोरे
+Dialogue: 0,0:00:09.20,0:00:09.90,Default,,0,0,0,,{\c&H00FFFFFF}खइयो {\c&H005CE4FF\fscx112\fscy112\bord37.33}ना{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}दो\N{\c&H00FFFFFF}नैना {\c&H00FFFFFF}मोरे
+Dialogue: 0,0:00:09.90,0:00:10.60,Default,,0,0,0,,{\c&H00FFFFFF}खइयो {\c&H00FFFFFF}ना {\c&H005CE4FF\fscx112\fscy112\bord37.33}दो{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}नैना {\c&H00FFFFFF}मोरे
+Dialogue: 0,0:00:10.60,0:00:11.30,Default,,0,0,0,,{\c&H00FFFFFF}खइयो {\c&H00FFFFFF}ना {\c&H00FFFFFF}दो\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}नैना{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}मोरे
+Dialogue: 0,0:00:11.30,0:00:12.00,Default,,0,0,0,,{\fade(0,0,255,0,0,580,700)}{\c&H00FFFFFF}खइयो {\c&H00FFFFFF}ना {\c&H00FFFFFF}दो\N{\c&H00FFFFFF}नैना {\c&H005CE4FF\fscx112\fscy112\bord37.33}मोरे{\fscx100\fscy100\bord33.33}
+Dialogue: 0,0:00:12.00,0:00:12.80,Default,,0,0,0,,{\fade(255,0,255,0,80,3880,4000)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}पिया{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}के\N{\c&H00FFFFFF}मिलन {\c&H00FFFFFF}की {\c&H00FFFFFF}आस
+Dialogue: 0,0:00:12.80,0:00:13.60,Default,,0,0,0,,{\c&H00FFFFFF}पिया {\c&H005CE4FF\fscx112\fscy112\bord37.33}के{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}मिलन {\c&H00FFFFFF}की {\c&H00FFFFFF}आस
+Dialogue: 0,0:00:13.60,0:00:14.40,Default,,0,0,0,,{\c&H00FFFFFF}पिया {\c&H00FFFFFF}के\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}मिलन{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}की {\c&H00FFFFFF}आस
+Dialogue: 0,0:00:14.40,0:00:15.20,Default,,0,0,0,,{\c&H00FFFFFF}पिया {\c&H00FFFFFF}के\N{\c&H00FFFFFF}मिलन {\c&H005CE4FF\fscx112\fscy112\bord37.33}की{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}आस
+Dialogue: 0,0:00:15.20,0:00:16.00,Default,,0,0,0,,{\fade(0,0,255,0,0,680,800)}{\c&H00FFFFFF}पिया {\c&H00FFFFFF}के\N{\c&H00FFFFFF}मिलन {\c&H00FFFFFF}की {\c&H005CE4FF\fscx112\fscy112\bord37.33}आस{\fscx100\fscy100\bord33.33}
+Dialogue: 0,0:00:25.00,0:00:27.16,Default,,0,0,0,,{\fade(255,0,255,0,80,6380,6500)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}ओ{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}नादान\N{\c&H00FFFFFF}परिंदे
+Dialogue: 0,0:00:27.16,0:00:29.32,Default,,0,0,0,,{\c&H00FFFFFF}ओ {\c&H005CE4FF\fscx112\fscy112\bord37.33}नादान{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}परिंदे
+Dialogue: 0,0:00:29.32,0:00:31.50,Default,,0,0,0,,{\fade(0,0,255,0,0,2060,2180)}{\c&H00FFFFFF}ओ {\c&H00FFFFFF}नादान\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}परिंदे{\fscx100\fscy100\bord33.33}
+Dialogue: 0,0:00:33.00,0:00:34.62,Default,,0,0,0,,{\fade(255,0,255,0,80,6380,6500)\fscx60\fscy60\t(0,120,\fscx110\fscy110)\t(120,200,\fscx100\fscy100)}{\c&H005CE4FF\fscx112\fscy112\bord37.33}घर{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}आजा,\N{\c&H00FFFFFF}घर {\c&H00FFFFFF}आजा
+Dialogue: 0,0:00:34.62,0:00:36.24,Default,,0,0,0,,{\c&H00FFFFFF}घर {\c&H005CE4FF\fscx112\fscy112\bord37.33}आजा,{\fscx100\fscy100\bord33.33}\N{\c&H00FFFFFF}घर {\c&H00FFFFFF}आजा
+Dialogue: 0,0:00:36.24,0:00:37.86,Default,,0,0,0,,{\c&H00FFFFFF}घर {\c&H00FFFFFF}आजा,\N{\c&H005CE4FF\fscx112\fscy112\bord37.33}घर{\fscx100\fscy100\bord33.33} {\c&H00FFFFFF}आजा
+Dialogue: 0,0:00:37.86,0:00:39.50,Default,,0,0,0,,{\fade(0,0,255,0,0,1520,1640)}{\c&H00FFFFFF}घर {\c&H00FFFFFF}आजा,\N{\c&H00FFFFFF}घर {\c&H005CE4FF\fscx112\fscy112\bord37.33}आजा{\fscx100\fscy100\bord33.33}
